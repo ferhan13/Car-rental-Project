@@ -12,3 +12,5 @@ model: string | number;
 transmission: "m" | "a";
 year: number;
 }
+
+export type OptionType = {  label: string; value: string }; 

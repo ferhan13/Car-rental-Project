@@ -24,7 +24,7 @@ const Hero = () => {
         animate={{ translateX: 0, scale: 1 }}
         transition={{ duration: 0.7 }}
         className="object-contain" 
-        src="/hero.png" 
+        src="/hero.png"
         alt="bmw" />
      </div>
   </div>
